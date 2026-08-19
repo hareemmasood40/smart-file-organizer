@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private environment variables
+.env
+
+# Local test folder
+messy/
