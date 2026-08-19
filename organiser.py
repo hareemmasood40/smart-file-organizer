@@ -208,5 +208,9 @@ def organise_folder(folder_path):
 
 
 if __name__ == "__main__":
-    # Change this path to organise any folder on your computer:
-    organise_folder(r"C:\Users\Hareem\Downloads")
+    folder_path = input("Enter the folder you want to organise: ").strip().strip('"')
+
+    if not os.path.isdir(folder_path):
+        print("Folder not found. Please check the path and try again.")
+    else:
+        organise_folder(folder_path)
